@@ -1,49 +1,75 @@
+
 <!DOCTYPE html>
-<html lang='fa'>
+<html lang="fa" dir="rtl">
 <head>
-<meta charset='UTF-8'>
-<meta name='viewport' content='width=device-width, initial-scale=1.0'>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>FortyPlusLife</title>
 <style>
     body {
-        margin: 0;
-        font-family: sans-serif;
         background-color: #000;
         color: #FFD700;
+        font-family: 'Tahoma', sans-serif;
         text-align: center;
-        padding: 50px 20px;
+        margin: 0;
+        padding: 0;
     }
-    img {
-        max-width: 150px;
-        margin-bottom: 20px;
+    header {
+        padding: 30px 0 10px 0;
+    }
+    header img {
+        width: 120px;
+        height: auto;
     }
     h1 {
-        font-size: 1.5em;
-        margin-bottom: 30px;
+        font-size: 1.6em;
+        color: #FFD700;
+        margin: 15px 0;
     }
-    a.button {
-        display: block;
+    h1::before, h1::after {
+        content: '\2728'; /* ستاره طلایی */
+        margin: 0 8px;
+    }
+    .button {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        background-color: transparent;
         border: 2px solid #FFD700;
         color: #FFD700;
+        padding: 12px 30px;
+        margin: 15px 0;
+        font-size: 1.1em;
+        cursor: pointer;
         text-decoration: none;
-        padding: 12px;
-        margin: 10px auto;
-        max-width: 300px;
         border-radius: 8px;
         transition: all 0.3s ease;
+        min-width: 220px;
     }
-    a.button:hover {
-        background-color: #FFD700;
-        color: #000;
+    .button:hover {
+        background-color: rgba(255, 215, 0, 0.1);
+        box-shadow: 0 0 12px #FFD700;
+    }
+    .button i {
+        margin-left: 8px;
+        color: #FFD700;
+    }
+    .buttons-container {
+        margin-top: 25px;
     }
 </style>
+<!-- آیکون‌ها از Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
-    <img src='https://40pluslife.carrd.co/assets/images/image01.jpg?v=9312a61a' alt='FortyPlusLife Logo'>
-    <h1>✨ با ما سفرت رو شروع کن ✨</h1>
-    <a href='#' class='button'>5 گام طلایی (به زودی)</a>
-    <a href='#' class='button'>ارتباط مستقیم (به زودی)</a>
-    <a href='#' class='button'>آخرین ویدیو اینستاگرام</a>
-    <a href='#' class='button'>وبلاگ FortyPlusLife (به زودی)</a>
+    <header>
+        <img src="fortypluslife_logo.png" alt="FortyPlusLife Logo">
+        <h1>با ما سفرت رو شروع کن</h1>
+    </header>
+    <div class="buttons-container">
+        <a href="#" class="button"><i class="fas fa-phone-alt"></i> تماس</a>
+        <a href="#" class="button"><i class="fab fa-instagram"></i> اینستاگرام</a>
+        <a href="#" class="button"><i class="fas fa-blog"></i> بلاگ</a>
+    </div>
 </body>
 </html>
